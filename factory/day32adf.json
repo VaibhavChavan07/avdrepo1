@@ -1,0 +1,16 @@
+{
+	"name": "day32adf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "af6cff2f-fe64-48c5-a029-8097677bb2a0",
+		"tenantId": "ebcc5bfe-0abd-4624-9693-71931a627226"
+	}
+}
